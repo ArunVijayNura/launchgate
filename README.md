@@ -2,7 +2,7 @@
 
 **The A/B test is green. Is it safe to ship?** LaunchGate reads a test once a week and answers ship, stop, keep running, or fix the test, with the reason.
 
-[![CI](https://github.com/ArunVijayNura/launchgate/actions/workflows/ci.yml/badge.svg)](https://github.com/ArunVijayNura/launchgate/actions/workflows/ci.yml)
+**[▶ Try it live](https://launchgate.streamlit.app/)** · [![CI](https://github.com/ArunVijayNura/launchgate/actions/workflows/ci.yml/badge.svg)](https://github.com/ArunVijayNura/launchgate/actions/workflows/ci.yml)
 
 ![Reading a test whose lift fades](docs/img/read.png)
 
