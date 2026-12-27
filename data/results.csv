@@ -1,0 +1,5 @@
+rule,shipped,bad_share_of_ships,wins_found,claimed_lift,true_lift,days,No effect,Real win,Real loss,Fades away,Broken split,Hurts the guardrail
+"Check daily, ship when green",0.4828,0.5365,0.8844,0.1112,0.0397,15.2492,0.1062,0.8844,0.0052,0.8997,0.8852,0.8925
+"Wait 14 days, then look once",0.3278,0.4912,0.6591,0.0832,0.0466,14.0,0.022,0.6591,0.0,0.6781,0.5475,0.6595
+"Wait 28 days, then look once",0.3835,0.4635,0.8132,0.0685,0.0474,28.0,0.0214,0.8132,0.0,0.504,0.8328,0.828
+LaunchGate,0.2375,0.2021,0.749,0.0816,0.0551,22.715,0.0201,0.749,0.0,0.4195,0.0,0.0
